@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Surprise my love 🫂💗</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PASSWORD PAGE -->
+    <div class="password-screen" id="passwordPage">
+
+        <div class="card">
+
+            <h1>Happy birthday meow 💋😺!!</h1>
+
+            <p>
+                every moment with youww is treasure 🧿🤌🏻💎
+            </p>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your secret password"
+            >
+
+            <button onclick="checkPassword()">
+                Open My Surprise love💌
+            </button>
+
+            <p id="message"></p>
+
+            <p class="bottom-message">
+                Surprise coming soon my man... 💋🫀😺💎
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- CAKE PAGE -->
+    <div class="cake-screen" id="cakePage" style="display: none;">
+
+        <h1>Happy Birthday My Love 💗</h1>
+
+        <p class="cake-message">
+            Make a wish and blow the candle 🕯️
+        </p>
+
+        <!-- CAKE -->
+        <div class="cake-container">
+
+            <div class="flame" id="flame">🔥</div>
+
+            <div class="candle"></div>
+
+            <div class="cake-top"></div>
+
+            <div class="cake">
+                <div class="cake-decoration">💗</div>
+            </div>
+
+            <div class="cake-plate"></div>
+
+        </div>
+
+        <button id="blowButton" onclick="blowCandle()">
+            Blow the Candle 🌬️
+        </button>
+
+        <h2 id="birthdayWish" style="display: none;">
+            Happy Birthday My Love! 🎂💗
+        </h2>
+
+        <p id="wishMessage" style="display: none;">
+            You are my favorite person in this world.
+            I love you so much! 🫂💋
+        </p>
+
+
+        <!-- BALLOONS -->
+        <div class="balloon-section" id="balloonSection" style="display: none;">
+
+            <h2>Pop the balloons, my love 🎈</h2>
+
+            <p>Click each balloon to reveal your surprise 💗</p>
+
+            <div class="balloons">
+
+                <button class="balloon balloon1" onclick="revealPhoto(0)">
+                    🎈
+                </button>
+
+                <button class="balloon balloon2" onclick="revealPhoto(1)">
+                    🎈
+                </button>
+
+                <button class="balloon balloon3" onclick="revealPhoto(2)">
+                    🎈
+                </button>
+
+                <button class="balloon balloon4" onclick="revealPhoto(3)">
+                    🎈
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PHOTO REVEAL -->
+        <div class="photo-section" id="photoSection" style="display: none;">
+
+            <h2>Our Beautiful Memories 📸</h2>
+
+            <div class="photos">
+
+                <div class="photo-card" id="photoCard0" style="display: none;">
+                    <img src="images/photo1.jpg" alt="Our memory 1">
+                    <p>My favorite person 💗</p>
+                </div>
+
+                <div class="photo-card" id="photoCard1" style="display: none;">
+                    <img src="images/photo2.jpg" alt="Our memory 2">
+                    <p>Every moment with you is special 🫂</p>
+                </div>
+
+                <div class="photo-card" id="photoCard2" style="display: none;">
+                    <img src="images/photo3.jpg" alt="Our memory 3">
+                    <p>You make my world beautiful 💋</p>
+                </div>
+
+                <div class="photo-card" id="photoCard3" style="display: none;">
+                    <img src="images/photo4.jpg" alt="Our memory 4">
+                    <p>Forever my love 💎</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,371 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffe0ec, #fff5e6);
+    min-height: 100vh;
+    text-align: center;
+}
+
+
+/* PASSWORD PAGE */
+
+.password-screen {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.card {
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+    text-align: center;
+    width: 100%;
+    max-width: 460px;
+    box-shadow: 0 15px 35px rgba(230, 70, 130, 0.2);
+}
+
+.card h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 48px;
+    color: #ed4f85;
+}
+
+.card p {
+    font-family: 'Dancing Script', cursive;
+    font-size: 25px;
+    color: #777;
+    margin: 25px 0;
+}
+
+input {
+    width: 100%;
+    padding: 18px;
+    border: 1px solid #ffb3cc;
+    border-radius: 12px;
+    font-size: 16px;
+    margin: 15px 0;
+    outline: none;
+}
+
+input:focus {
+    border-color: #ed4f85;
+}
+
+button {
+    border: none;
+    background: #ed4f85;
+    color: white;
+    padding: 17px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #d93670;
+    transform: scale(1.05);
+}
+
+.bottom-message {
+    color: #ed4f85 !important;
+}
+
+
+/* CAKE PAGE */
+
+.cake-screen {
+    min-height: 100vh;
+    padding: 35px 15px;
+}
+
+.cake-screen h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 48px;
+    color: #ed4f85;
+}
+
+.cake-message {
+    font-family: 'Dancing Script', cursive;
+    font-size: 28px;
+    color: #777;
+}
+
+
+/* CAKE DESIGN */
+
+.cake-container {
+    position: relative;
+    width: 250px;
+    height: 230px;
+    margin: 60px auto 25px;
+}
+
+.cake {
+    position: absolute;
+    bottom: 35px;
+    left: 25px;
+    width: 200px;
+    height: 100px;
+    background: #ffb3cc;
+    border-radius: 15px 15px 20px 20px;
+    box-shadow: inset 0 -15px #f78eb2;
+}
+
+.cake-top {
+    position: absolute;
+    bottom: 125px;
+    left: 25px;
+    width: 200px;
+    height: 35px;
+    background: #fff0f5;
+    border-radius: 50%;
+    border: 4px solid #ffb3cc;
+    z-index: 2;
+}
+
+.cake-decoration {
+    font-size: 35px;
+    padding-top: 25px;
+}
+
+.cake-plate {
+    position: absolute;
+    bottom: 20px;
+    left: 5px;
+    width: 240px;
+    height: 20px;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 5px 10px #e8a0b8;
+}
+
+.candle {
+    position: absolute;
+    bottom: 155px;
+    left: 115px;
+    width: 20px;
+    height: 65px;
+    background: repeating-linear-gradient(
+        45deg,
+        #fff,
+        #fff 5px,
+        #ff8fb5 5px,
+        #ff8fb5 10px
+    );
+    border-radius: 5px;
+    z-index: 3;
+}
+
+.flame {
+    position: absolute;
+    bottom: 215px;
+    left: 105px;
+    font-size: 35px;
+    z-index: 4;
+    animation: flicker 0.5s infinite alternate;
+}
+
+@keyframes flicker {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.15);
+    }
+}
+
+
+/* BIRTHDAY WISH */
+
+#birthdayWish {
+    font-family: 'Dancing Script', cursive;
+    font-size: 40px;
+    color: #ed4f85;
+}
+
+#wishMessage {
+    font-size: 18px;
+    color: #777;
+    line-height: 1.8;
+}
+
+
+/* BALLOONS */
+
+.balloon-section {
+    margin-top: 40px;
+}
+
+.balloon-section h2,
+.photo-section h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 35px;
+    color: #ed4f85;
+}
+
+.balloons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 30px auto;
+}
+
+.balloon {
+    font-size: 55px;
+    background: transparent;
+    padding: 5px;
+    animation: float 1.5s infinite alternate;
+}
+
+.balloon:hover {
+    background: transparent;
+}
+
+.balloon1 {
+    animation-delay: 0s;
+}
+
+.balloon2 {
+    animation-delay: 0.3s;
+}
+
+.balloon3 {
+    animation-delay: 0.6s;
+}
+
+.balloon4 {
+    animation-delay: 0.9s;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-15px);
+    }
+}
+
+
+/* PHOTO REVEAL */
+
+.photo-section {
+    margin: 40px auto;
+    max-width: 900px;
+}
+
+.photos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
+}
+
+.photo-card {
+    background: white;
+    padding: 15px;
+    border-radius: 20px;
+    width: 220px;
+    box-shadow: 0 10px 25px rgba(230, 70, 130, 0.2);
+    animation: appear 0.7s ease;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.photo-card p {
+    font-family: 'Dancing Script', cursive;
+    font-size: 24px;
+    color: #ed4f85;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .card {
+        padding: 25px;
+    }
+
+    .card h1 {
+        font-size: 38px;
+    }
+
+    .cake-screen h1 {
+        font-size: 38px;
+    }
+
+    .photo-card {
+        width: 90%;
+        max-width: 300px;
+    }
+
+}
+.balloon-section h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 45px;
+    font-weight: 700;
+    color: #ff4081;
+}
+#wishMessage {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-style: italic;
+    color: #d63384;
+    line-height: 1.8;
+}
+
+/* Balloon heading */
+.balloon-section h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 45px;
+    color: #ff4081;
+    font-weight: 700;
+}
+
+/* Balloon instruction */
+.balloon-section p {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-style: italic;
+    color: #a855f7;
+}
+
+/* Birthday love message */
+#wishMessage {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    color: #d63384;
+    line-height: 1.8;
+}
